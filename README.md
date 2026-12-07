@@ -1,10 +1,18 @@
 # Karin
 
+[![NuGet](https://img.shields.io/nuget/vpre/Karin.HttpServer.svg)](https://www.nuget.org/packages/Karin.HttpServer)
+
 A small HTTP/1.1 server written in C# to learn how web servers work. It supports basic routing and JSON request bodies. Not intended for production use.
 
 ## Requirements
 
 .NET 10
+
+## Install
+
+```bash
+dotnet add package Karin.HttpServer --version 0.1.0-preview.1
+```
 
 ## Usage
 
